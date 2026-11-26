@@ -1,0 +1,17 @@
+{
+	"name": "Nova Prismatic",
+	"description": "",
+	"authors": [
+		{ "name": "r__", "id": "0" }
+	],
+	"semanticColors": {
+		"BACKGROUND_BASE_LOW": ["", "#ffffff"]
+	},
+	"rawColors": {
+		"BLUE_NEW_37": "#e2a0ff",
+		"BRAND_NEW_500_ALPHA_20": "#dc8eff4d",
+		"NEUTRAL_43": "#413568",
+		"YELLOW_300": "#e2a0ff"
+	},
+	"spec": 2
+}
